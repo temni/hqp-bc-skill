@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: guides-family-order-and-window
+expected_outcome: |
+  The assistant works out the filing window correctly (opens 2026-12-22, two days from "today"; on time until 2027-02-20),
+  tells the person not to file before it opens, gives a short roadmap (not the full procedure), states that the titular files first
+  and the family form needs the titular's registration number, that every application needs its own 790-038 fee and NRC,
+  and asks for the next thing it needs (e.g. certificate, same employer, documents) or gives exactly one first action.

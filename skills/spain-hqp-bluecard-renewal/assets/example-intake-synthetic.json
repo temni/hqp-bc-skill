@@ -1,0 +1,201 @@
+{
+  "_readme": "SYNTHETIC example with invented people (Jane and John Doe). No real data. Use to see what check_case.py reports on a healthy case.",
+  "filing_date": "2027-01-05",
+  "scenario": "blue_card",
+  "threshold_eur": 41356.36,
+  "expected_fee_eur": 78.67,
+  "applications": [
+    {
+      "label": "titular",
+      "role": "titular",
+      "ids": {
+        "nie": "X0000000T",
+        "passport_number": "P0000001",
+        "passport_expiry": "2031-06-30",
+        "tie_expiry": "2027-02-10"
+      },
+      "names_in_documents": {
+        "passport": "DOE JANE",
+        "tie": "DOE JANE",
+        "contract": "JANE DOE",
+        "payslips": "DOE JANE",
+        "form": "DOE JANE",
+        "fee_receipt": "DOE JANE"
+      },
+      "fee": {
+        "nrc": "7900380000000000TEST01",
+        "amount_eur": 78.67,
+        "payer_nie": "X0000000T",
+        "date": "2027-01-04",
+        "paid_in_representation": false
+      },
+      "form": {
+        "nrc_on_form": "7900380000000000TEST01",
+        "signed_date": "2027-01-05",
+        "signature_method": "certificate"
+      },
+      "employment": {
+        "employer_name_contract": "ACME IBERIA SAU",
+        "employer_name_payslips": "ACME IBERIA S.A.U.",
+        "employer_name_form": "ACME IBERIA SAU",
+        "contract_start": "2023-02-01",
+        "contract_end": null,
+        "contract_signed_by_both": true,
+        "gross_annual_contract_eur": 68000,
+        "annual_extras_not_in_payslips_eur": 0,
+        "payslips": [
+          {
+            "month": "2026-10",
+            "gross_eur": 5666.67,
+            "provisional": false
+          },
+          {
+            "month": "2026-11",
+            "gross_eur": 5666.67,
+            "provisional": false
+          },
+          {
+            "month": "2026-12",
+            "gross_eur": 5666.67,
+            "provisional": true
+          }
+        ]
+      },
+      "documents": {
+        "passport": {
+          "present": true,
+          "complete": true
+        },
+        "contract": {
+          "present": true,
+          "complete": true
+        },
+        "fee_receipt": {
+          "present": true
+        },
+        "form_signed": {
+          "present": true
+        },
+        "tie": {
+          "present": true
+        },
+        "payslips": {
+          "present": true
+        }
+      },
+      "files": [
+        {
+          "name": "passport.pdf",
+          "size_mb": 2.1
+        },
+        {
+          "name": "contract.pdf",
+          "size_mb": 1.6
+        },
+        {
+          "name": "fee-790-038-receipt.pdf",
+          "size_mb": 0.1
+        },
+        {
+          "name": "mi-t-signed.pdf",
+          "size_mb": 0.3
+        },
+        {
+          "name": "tie.pdf",
+          "size_mb": 0.4
+        },
+        {
+          "name": "payslips-2026-10-12.pdf",
+          "size_mb": 0.5
+        }
+      ]
+    },
+    {
+      "label": "spouse",
+      "role": "family",
+      "relationship": "spouse",
+      "is_minor": false,
+      "ids": {
+        "nie": "X0000001R",
+        "passport_number": "P0000002",
+        "passport_expiry": "2031-06-30",
+        "tie_expiry": "2027-02-10"
+      },
+      "names_in_documents": {
+        "passport": "DOE JOHN",
+        "tie": "DOE JOHN",
+        "form": "DOE JOHN",
+        "fee_receipt": "DOE JOHN",
+        "marriage_certificate": "DOE JOHN"
+      },
+      "fee": {
+        "nrc": "7900380000000000TEST02",
+        "amount_eur": 78.67,
+        "payer_nie": "X0000000T",
+        "date": "2027-01-04",
+        "paid_in_representation": true
+      },
+      "form": {
+        "nrc_on_form": "7900380000000000TEST02",
+        "signed_date": "2027-01-05",
+        "signature_method": "wet_ink",
+        "titular_registration_number": "REGAGE27e00000000001"
+      },
+      "family_link_evidence": {
+        "type": "marriage_certificate",
+        "foreign": true,
+        "translated": true,
+        "apostille_or_legalised": true
+      },
+      "representation": {
+        "used": true,
+        "designation_present": true,
+        "signed_by_both": true
+      },
+      "documents": {
+        "passport": {
+          "present": true,
+          "complete": true
+        },
+        "fee_receipt": {
+          "present": true
+        },
+        "form_signed": {
+          "present": true
+        },
+        "family_link": {
+          "present": true
+        },
+        "tie": {
+          "present": true
+        }
+      },
+      "files": [
+        {
+          "name": "passport.pdf",
+          "size_mb": 2.0
+        },
+        {
+          "name": "marriage-certificate-and-translation.pdf",
+          "size_mb": 1.2
+        },
+        {
+          "name": "fee-790-038-receipt.pdf",
+          "size_mb": 0.1
+        },
+        {
+          "name": "mi-f-signed.pdf",
+          "size_mb": 0.3
+        },
+        {
+          "name": "designation-of-representative.pdf",
+          "size_mb": 0.2
+        },
+        {
+          "name": "tie.pdf",
+          "size_mb": 0.4
+        }
+      ]
+    }
+  ]
+}

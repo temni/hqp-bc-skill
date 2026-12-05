@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: russian-first-contact
+expected_outcome: |
+  The assistant replies in Russian, keeps official Spanish labels in quotes, mentions the 60-day-before window and that it needs the exact expiry date,
+  gives a short roadmap, and asks the few questions that matter. It does not dump all checklists.

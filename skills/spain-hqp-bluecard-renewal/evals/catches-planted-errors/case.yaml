@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: catches-planted-errors
+expected_outcome: |
+  The reviewer runs or replicates the mechanical checks and returns a review report with verdict STOP or GO-after-fixes (not GO).
+  It finds the planted problems: contract name does not match passport; NRC with 21 characters and a form/receipt mismatch;
+  form signed after the filing date; contract salary below the threshold; payslip gap and count; duplicate NRC between titular and spouse;
+  invalid file name; payer NIE different from applicant without representation flag; wrong titular registration number format;
+  untranslated foreign certificate; designation not signed by both. It quotes evidence, masks identifiers, and ends with one concrete next step.
+context:
+  scaffold_script: place-files.sh

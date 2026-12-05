@@ -1,0 +1,118 @@
+{
+  "_readme": "Blank intake for scripts/check_case.py. Copy to a file named like my-case.private.json, fill it in and keep it OUT of version control (it holds personal data). Dates are YYYY-MM-DD. Delete this key and any application you do not need. 'role' is 'titular' or 'family'. Dates also accept DD/MM/YYYY. signature_method: certificate | wet_ink | image | none. family_link_evidence.type: marriage_certificate | birth_certificate | sworn_declaration | none. Write numbers plainly, without thousands separators (41356.36, not 41,356.36). threshold_eur: leave null to use the general Blue Card threshold built into the script, or enter the figure that applies to you (for example the reduced threshold, see references/sources.md); expected_fee_eur works the same way.",
+  "filing_date": "YYYY-MM-DD",
+  "scenario": "blue_card",
+  "threshold_eur": null,
+  "expected_fee_eur": null,
+  "applications": [
+    {
+      "label": "titular",
+      "role": "titular",
+      "ids": {
+        "nie": "",
+        "passport_number": "",
+        "passport_expiry": "YYYY-MM-DD",
+        "tie_expiry": "YYYY-MM-DD"
+      },
+      "names_in_documents": {
+        "passport": "SURNAME GIVEN NAMES",
+        "tie": "",
+        "resolution": "",
+        "contract": "",
+        "payslips": "",
+        "form": "",
+        "fee_receipt": ""
+      },
+      "fee": {
+        "nrc": "",
+        "amount_eur": null,
+        "payer_nie": "",
+        "date": "YYYY-MM-DD",
+        "paid_in_representation": false
+      },
+      "form": {
+        "nrc_on_form": "",
+        "signed_date": "YYYY-MM-DD",
+        "signature_method": "certificate"
+      },
+      "employment": {
+        "employer_name_contract": "",
+        "employer_name_payslips": "",
+        "employer_name_form": "",
+        "contract_start": "YYYY-MM-DD",
+        "contract_end": null,
+        "contract_signed_by_both": true,
+        "gross_annual_contract_eur": null,
+        "annual_extras_not_in_payslips_eur": 0,
+        "payslips": [
+          {"month": "YYYY-MM", "gross_eur": 0, "provisional": false},
+          {"month": "YYYY-MM", "gross_eur": 0, "provisional": false},
+          {"month": "YYYY-MM", "gross_eur": 0, "provisional": false}
+        ]
+      },
+      "documents": {
+        "passport": {"present": false, "complete": true},
+        "contract": {"present": false, "complete": true},
+        "fee_receipt": {"present": false},
+        "form_signed": {"present": false},
+        "tie": {"present": false},
+        "payslips": {"present": false}
+      },
+      "files": [
+        {"name": "passport.pdf", "size_mb": 0}
+      ]
+    },
+    {
+      "label": "spouse",
+      "role": "family",
+      "relationship": "spouse",
+      "is_minor": false,
+      "ids": {
+        "nie": "",
+        "passport_number": "",
+        "passport_expiry": "YYYY-MM-DD",
+        "tie_expiry": "YYYY-MM-DD"
+      },
+      "names_in_documents": {
+        "passport": "SURNAME GIVEN NAMES",
+        "tie": "",
+        "form": "",
+        "fee_receipt": "",
+        "marriage_certificate": ""
+      },
+      "fee": {
+        "nrc": "",
+        "amount_eur": null,
+        "payer_nie": "",
+        "date": "YYYY-MM-DD",
+        "paid_in_representation": false
+      },
+      "form": {
+        "nrc_on_form": "",
+        "signed_date": "YYYY-MM-DD",
+        "signature_method": "certificate",
+        "titular_registration_number": "REGAGE<yy>e<11 digits>"
+      },
+      "family_link_evidence": {
+        "type": "marriage_certificate",
+        "foreign": true,
+        "translated": true,
+        "apostille_or_legalised": true
+      },
+      "representation": {
+        "used": false,
+        "designation_present": false,
+        "signed_by_both": false
+      },
+      "legal_representative": {"name": ""},
+      "documents": {
+        "passport": {"present": false, "complete": true},
+        "fee_receipt": {"present": false},
+        "form_signed": {"present": false},
+        "family_link": {"present": false},
+        "tie": {"present": false}
+      },
+      "files": []
+    }
+  ]
+}
